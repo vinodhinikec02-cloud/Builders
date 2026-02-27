@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nagercoil Builders Navbar</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background:white;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  nav {
+    background:navy;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 60px;
+    height: 90px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+  }
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  /* Logo Icon */
+  .logo-icon img{
+    width: 150px;
+    height: 100px;
+position: relative;
+left: 30px;
+  }
+
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+.nav-links a:hover{
+  color:yellow;
+}
+  .btn-enquiry {
+    background: #f5c518;
+    color: #0a0e27;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+  }
+  .scene img{
+    width: 1520px;
+  }
+    .section {
+    background: #faf8e8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 60px 80px;
+    gap: 100px;
+    
+  }
+
+  .text-side {
+    flex: 1;
+    max-width: 500px;
+    margin-left: 80px;
+  }
+
+  .text-side h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 24px;
+    line-height: 1.2;
+  }
+
+  .text-side h2 .accent {
+    color: #f0b429;
+  }
+
+  .text-side p {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: #444;
+  }
+
+  /* Illustration Side */
+  .illustration {
+    flex: 1.2;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 420px;
+  }
+ footer {
+      background-color: #0d1b4b;
+      color: #fff;
+      padding: 50px 80px 50px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1.4fr;
+      gap: 40px;
+     
+      margin: 0 auto;
+    }
+
+    /* ── Column 1: Brand ── */
+    .brand .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+.logo img{
+width: 150px;
+    height: 100px;
+position: relative;
+
+}
+    .brand p {
+      font-size: 0.9rem;
+      color: #cdd5e0;
+      line-height: 1.8;
+      max-width: 280px;
+      margin-bottom: 24px;
+      margin-left: 100px;
+    }
+
+
+    .social-icons a {
+    
+      text-decoration: none;
+    margin-left: 80px;
+    }
+
+    
+
+    /* ── Column 2: Categories ── */
+    .categories h3,
+    .contact h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #f5a623;
+      margin-bottom: 22px;
+      margin-top: 70px;
+    }
+
+    .categories ul {
+      list-style: none;
+    }
+
+    .categories ul li {
+      margin-bottom: 18px;
+    }
+
+    .categories ul li a {
+      text-decoration: none;
+      color: #cdd5e0;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .categories ul li a:hover { color: #f5a623; }
+
+    /* ── Column 3: Contact ── */
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .contact-item .icon-circle {
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      border-radius: 50%;
+      background-color: #f5a623;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #0d1b4b;
+      font-size: 0.85rem;
+    }
+
+    .contact-item span {
+      font-size: 0.9rem;
+      color: #cdd5e0;
+      line-height: 1.6;
+      padding-top: 4px;
+    }
+ 
+  </style>
+</head>
+<body>
+<nav>
+  <div class="logo">
+    <div class="logo-icon">
+      <!-- Hexagon logo with NB letters -->
+      <a href="Homepage.html"><img src="Proimages/logo.jpg"></a>
+    </div>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="About.html">About Us</a></li>
+    <li><a href="Services.html">Services</a></li>
+     <li><a href="Planpricing.html">Plan</a><span style="color: white;">&amp;</span><a href="#">Pricing</a></li>
+    <li><a href="project.html">Projects</a></li>
+    <li><a href="Enquiry.html" class="btn-enquiry">Enquiry</a></li>
+  </ul>
+</nav>
+<div class="scene">
+  
+  <img src="Proimages/plan&design.png">
+</div>
+<section class="section">
+  <!-- Text Side -->
+  <div class="text-side">
+    <h2>Plan <span class="accent">and</span> Design</h2>
+    <p>Our expert team specializes in creating innovative and functional designs tailored to your needs. We provide detailed planning, architectural design, and 3D modeling to bring your vision to life. With a focus on efficiency, aesthetics, and sustainability, we ensure a seamless transition from concept to construction.</p>
+  </div>
+
+  <!-- Illustration Side -->
+  <div class="illustration">
+<img src="Proimages/planmodel.png">
+  </div>
+</section>
+<footer>
+
+    <!-- Column 1: Brand -->
+    <div class="brand">
+      <div class="logo">
+       
+        <img src="Proimages/logo.jpg">
+      </div>
+      <p>Nagercoil Builders offering a range of services from residential and commercial building to interior design and renovation.</p>
+      <div class="social-icons">
+        <a href="#" class="insta" aria-label="Instagram"><img src="Proimages/inst.png"></a>
+        <a href="#" class="youtube" aria-label="YouTube"><img src="Proimages/yt.png"></a>
+        <a href="#" class="facebook" aria-label="Facebook"><img src="Proimages/face.png"></a>
+      </div>
+    </div>
+
+    <!-- Column 2: Categories -->
+    <div class="categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Plans and Pricing</a></li>
+        <li><a href="#">Projects</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Contact -->
+    <div class="contact">
+      <h3>Contact Us</h3>
+
+      <div class="contact-item">
+        <div class="icon-circle"><i class="bx bx-phone"></i></div>
+        <span>+91 9597751076, 9443102048</span>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon-circle"><i class="bx bx-envelope"></i></div>
+        <span>nagercoilbuilders2@gmail.com</span>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon-circle"><i class="bx bx-globe"></i></div>
+        <span>www.nagercoilbuilders.com</span>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon-circle"><i class="bx bx-send"></i></div>
+        <span>4/26A Adaikalapattinam,<br>Pavoorchatram.</span>
+      </div>
+    </div>
+
+  </footer>
+</body>
+</html>

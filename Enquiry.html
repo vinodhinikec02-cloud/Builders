@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Enquiry</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  .modal {
+    display: flex;
+    width: 860px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+     position: relative;
+  z-index: 1;
+  }
+
+  /* LEFT PANEL */
+  .left-panel {
+    background: #fef9e7;
+    width: 340px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 30px;
+    text-align: center;
+    border-right: 1px solid #f0e8c8;
+  }
+  .left-panel img{
+    width: 300px;
+  }
+
+  .left-panel h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }
+
+  .left-panel h2 span {
+    color: #d4a017;
+  }
+
+  .left-panel p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+
+
+  /* RIGHT PANEL */
+  .right-panel {
+    flex: 1;
+    padding: 36px 40px 36px;
+    position: relative;
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    width: 28px;
+    height: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #666;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+  }
+
+  .modal-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 24px;
+  }
+
+  .modal-title span {
+    color: #d4a017;
+  }
+
+  .form-group {
+    margin-bottom: 16px;
+  }
+
+  .form-group label {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 6px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    border: 1.5px solid #ddd;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 13.5px;
+    color: #333;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.2s;
+    background: #fff;
+  }
+
+  .form-group input::placeholder,
+  .form-group textarea::placeholder {
+    color: #aaa;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: #d4a017;
+  }
+
+  .form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23666' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    color: #aaa;
+    cursor: pointer;
+  }
+
+  .form-group textarea {
+    resize: vertical;
+    height: 100px;
+    min-height: 80px;
+  }
+
+  .captcha-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+
+  .captcha-row input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #d4a017;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .captcha-row label {
+    font-size: 13.5px;
+    color: #333;
+    cursor: pointer;
+  }
+
+  .submit-btn {
+    width: 100%;
+    background: #d4a017;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: background 0.2s;
+  }
+
+  .submit-btn:hover {
+    background: #c49010;
+  }
+  .bg-frame {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  z-index: -1;
+}
+</style>
+</head>
+<body>
+  <iframe src="Homepage.html" class="bg-frame"></iframe>
+<div class="modal">
+  <!-- LEFT PANEL -->
+  <div class="left-panel">
+    <h2>Do you have a <span>Questions?</span></h2>
+    <p>Serving the greater Seattle area beyond. For more information on our services, or to inquire about a future project, give us a call!</p>
+    <img src="Proimages/enquiry.png">
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="right-panel">
+    <button class="close-btn" onclick="closePopup()">&#x2715;</button>
+
+    <h2 class="modal-title">Quick <span>Enquiry</span></h2>
+
+    <div class="form-group">
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter Your Name">
+    </div>
+
+    <div class="form-group">
+      <label>Email Address</label>
+      <input type="email" placeholder="Enter Your Email">
+    </div>
+
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="tel" placeholder="Enter Phone Number">
+    </div>
+
+    <div class="form-group">
+      <label>Select Services</label>
+      <select>
+        <option value="" disabled selected>Services</option>
+        <option>Services</option>
+        <option>Construction</option>
+        <option>Interior Design</option>
+        <option>Renovation</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Your Message</label>
+      <textarea placeholder="Your Message"></textarea>
+    </div>
+
+    <div class="captcha-row">
+      <input type="checkbox" id="robot">
+      <label for="robot">I'm not a robot</label>
+    </div>
+
+    <button class="submit-btn"><a href="Homepage.html" style="text-decoration: none; color: black;">Submit</a></button>
+  </div>
+</div>
+
+</body>
+</html>
